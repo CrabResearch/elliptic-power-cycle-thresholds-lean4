@@ -33,7 +33,6 @@ weakLeanArgs = ["--trust=0"]
 
 [[lean_lib]]
 name = "LocalShared"
-roots = ["Proofs.Shared.SH_G1_WirtingerWeil", "Proofs.Shared.SH_G4_GeneralWeilAndElliptic"]
 weakLeanArgs = ["--trust=0"]
 
 [[lean_lib]]
