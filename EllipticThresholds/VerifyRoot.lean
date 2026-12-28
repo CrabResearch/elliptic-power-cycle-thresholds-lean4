@@ -1,5 +1,5 @@
-import Proofs.Shared.SH_G1_WirtingerWeil
-import Proofs.Shared.SH_G4_GeneralWeilAndElliptic
+import LocalShared.SH_G1_WirtingerWeil
+import LocalShared.SH_G4_GeneralWeilAndElliptic
 import Proofs.EllipticThresholds.ET_A1_LatticeMin
 import Proofs.EllipticThresholds.ET_A2_SL2Dimensions
 import Proofs.EllipticThresholds.ET_A3_QuadraticForms

@@ -1,5 +1,5 @@
 import Proofs.EllipticThresholds.ET_A2_SL2Dimensions
-import Proofs.Shared.SH_G4_GeneralWeilAndElliptic
+import LocalShared.SH_G4_GeneralWeilAndElliptic
 
 /-!
 # Paper G, §§6–7. The integral symmetric quotient and the degree inequality

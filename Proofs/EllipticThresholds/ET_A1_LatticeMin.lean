@@ -1,5 +1,5 @@
-import Proofs.Shared.SH_G1_WirtingerWeil
-import Proofs.Shared.SH_G4_GeneralWeilAndElliptic
+import LocalShared.SH_G1_WirtingerWeil
+import LocalShared.SH_G4_GeneralWeilAndElliptic
 import Mathlib.Data.Nat.Squarefree
 import Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass
 

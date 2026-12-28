@@ -1,6 +1,6 @@
 name = "elliptic_power_cycle_thresholds"
 version = "0.1.0"
-defaultTargets = ["EllipticThresholds", "ProofsSharedLocal", "ProofsEllipticThresholds"]
+defaultTargets = ["EllipticThresholds", "LocalShared", "ProofsEllipticThresholds"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -32,7 +32,7 @@ name = "EllipticThresholds"
 weakLeanArgs = ["--trust=0"]
 
 [[lean_lib]]
-name = "ProofsSharedLocal"
+name = "LocalShared"
 roots = ["Proofs.Shared.SH_G1_WirtingerWeil", "Proofs.Shared.SH_G4_GeneralWeilAndElliptic"]
 weakLeanArgs = ["--trust=0"]
 
